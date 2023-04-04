@@ -3,7 +3,9 @@ This code is a manifest file for a Google Chrome extension.
 The first three lines indicate the version of the manifest being used, the version of the extension, and the author(s) of the extension.
 
 >   "manifest_version": 3,
+
 >   "version": "1.1.1",
+
 >   "author": "Andrew Niziolek, Chris DiGrazio",
 
 The next few lines provide information about the extension, including the name of the extension, a brief description of what the extension does, and the icons that are associated with the extension.
