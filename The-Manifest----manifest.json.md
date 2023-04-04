@@ -1,4 +1,4 @@
-This code is a manifest file for a Google Chrome extension.
+This code is the manifest for the extension. The manifest includes information about the extension such as name, description, required permissions, version information, 
 
 The first three lines indicate the version of the manifest being used, the version of the extension, and the author(s) of the extension.
 
