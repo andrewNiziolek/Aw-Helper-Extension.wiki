@@ -9,6 +9,7 @@ The first three lines indicate the version of the manifest being used, the versi
 The next few lines provide information about the extension, including the name of the extension, a brief description of what the extension does, and the icons that are associated with the extension.
 
 >   "name": "Awin Helper",
+
 >   "description": "This extension is to assist Awin Staff in generating query appends. This is a community-made extension.",
 
 >   "icons": {
