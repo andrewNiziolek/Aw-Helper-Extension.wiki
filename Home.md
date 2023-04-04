@@ -4,7 +4,4 @@ This Wiki is designed to help people learn to write Chrome extensions. I've spen
 
 ***
 
-** Table of Contents **
-* Home
-* Assets
-* Scripts
+If you have any specific sections of code you think could be more thoroughly explained, please note in a comment or issue report.
