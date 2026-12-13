@@ -1,4 +1,5 @@
 **Effective date:** December 13, 2026
+
 **Applies to:** Awin Helper for Chrome and Edge, version 3.1 and later. You can check your version on your browser's extensions page.
 
 Awin Helper is a community-developed, open-source extension maintained by its developer, Andrew Niziolek. **It is not made, owned, operated, or endorsed by Awin.** The code is public at [github.com/andrewNiziolek/Aw-Helper-Extension](https://github.com/andrewNiziolek/Aw-Helper-Extension) (AGPL-3.0-or-later), so anyone can check this policy against it.
